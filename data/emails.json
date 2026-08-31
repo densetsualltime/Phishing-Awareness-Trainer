@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "subject": "Urgent: Your account will be suspended in 24 hours",
+    "sender_name": "IT Support",
+    "sender_email": "it-support@secure-mail-verify.com",
+    "body": "Dear User,\n\nWe detected unusual activity on your account. You must verify your identity within 24 hours or your account will be permanently suspended.\n\nClick here to verify now: http://secure-mail-verify.com/verify?id=8821\n\nFailure to act will result in loss of access.\n\nIT Support Team",
+    "is_phishing": true,
+    "red_flags": ["urgency", "mismatched_domain", "generic_greeting", "suspicious_link", "threat_intimidation"],
+    "explanation": "Creates false urgency, threatens loss of access, uses a generic greeting, and the sender domain does not match any real company you'd recognize."
+  },
+  {
+    "id": 2,
+    "subject": "Your March invoice is ready",
+    "sender_name": "Billing - CloudDesk",
+    "sender_email": "billing@clouddesk.com",
+    "body": "Hi Alex,\n\nYour invoice for March is now available in your account dashboard. Log in at app.clouddesk.com to view or download it.\n\nQuestions? Reply to this email or visit our help center.\n\nThanks,\nCloudDesk Billing",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Addressed by name, no urgency, no request for credentials, and directs you to log in directly at the known app URL rather than clicking an embedded link."
+  },
+  {
+    "id": 3,
+    "subject": "You have WON a $1000 Amazon Gift Card!!!",
+    "sender_name": "Rewards Center",
+    "sender_email": "rewards@prize-notify.win",
+    "body": "CONGRATULATIONS!!!\n\nYou have been randomly selected to receive a $1000 Amazon Gift Card. This offer expires in 2 hours!\n\nClaim your prize now: http://prize-notify.win/claim\n\nDon't miss out!",
+    "is_phishing": true,
+    "red_flags": ["too_good_to_be_true", "urgency", "suspicious_link", "mismatched_domain"],
+    "explanation": "Unsolicited prize, unrealistic urgency (2-hour expiry), excessive punctuation, and a suspicious .win domain that no legitimate retailer would use."
+  },
+  {
+    "id": 4,
+    "subject": "Team lunch on Friday?",
+    "sender_name": "Priya Nandan",
+    "sender_email": "priya.nandan@yourcompany.com",
+    "body": "Hey team,\n\nThinking of organizing a team lunch this Friday at 12:30. Let me know if you're in so I can book a table.\n\nCheers,\nPriya",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Casual, low-stakes internal message from a colleague's normal company email address with no links or requests for sensitive data."
+  },
+  {
+    "id": 5,
+    "subject": "Password Expiration Notice",
+    "sender_name": "Helpdesk",
+    "sender_email": "helpdesk@yourcompany-support.net",
+    "body": "Your password will expire today.\n\nTo avoid losing access to your email and files, please update your password immediately using the link below:\n\nhttp://yourcompany-support.net/reset\n\nThank you,\nHelpdesk",
+    "is_phishing": true,
+    "red_flags": ["urgency", "mismatched_domain", "credential_request", "suspicious_link"],
+    "explanation": "The domain 'yourcompany-support.net' is not your actual company domain, it pressures immediate action, and it asks you to reset your password through an external link."
+  },
+  {
+    "id": 6,
+    "subject": "Reminder: Sprint review tomorrow at 10am",
+    "sender_name": "Marcus Lee",
+    "sender_email": "marcus.lee@yourcompany.com",
+    "body": "Hi all,\n\nJust a reminder that our sprint review is scheduled for tomorrow at 10am in the main conference room. Please have your demo ready.\n\nThanks,\nMarcus",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Routine, expected internal communication with no links, no urgency, and a legitimate sender address."
+  },
+  {
+    "id": 7,
+    "subject": "Confirm your bank details to receive your refund",
+    "sender_name": "Tax Refund Office",
+    "sender_email": "refunds@gov-taxreturn-portal.com",
+    "body": "Dear Taxpayer,\n\nOur records show you are eligible for a tax refund of $842.17. To process your refund, please confirm your bank account and routing number by clicking below.\n\nhttp://gov-taxreturn-portal.com/refund-form\n\nThis offer expires in 48 hours.",
+    "is_phishing": true,
+    "red_flags": ["credential_request", "mismatched_domain", "urgency", "generic_greeting"],
+    "explanation": "Government agencies do not request bank details by email, the domain is not an official government domain, and it uses a countdown to pressure quick action."
+  },
+  {
+    "id": 8,
+    "subject": "Your order has shipped",
+    "sender_name": "Orders - Northwind Retail",
+    "sender_email": "orders@northwindretail.com",
+    "body": "Hi Sam,\n\nGood news! Your order #48213 has shipped and is on its way. Track your package at northwindretail.com/track.\n\nExpected delivery: Thursday.\n\nThanks for shopping with us,\nNorthwind Retail",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Matches an expected order, addressed by name, points to the retailer's own site rather than an embedded tracking link, and has no urgency or credential request."
+  },
+  {
+    "id": 9,
+    "subject": "Unusual sign-in attempt on your account",
+    "sender_name": "Security Team",
+    "sender_email": "security@account-alert-center.com",
+    "body": "We noticed a sign-in attempt from a new device in Lagos, Nigeria.\n\nIf this wasn't you, secure your account immediately by verifying your login here: http://account-alert-center.com/secure\n\nIgnoring this message may result in unauthorized access to your data.",
+    "is_phishing": true,
+    "red_flags": ["mismatched_domain", "suspicious_link", "threat_intimidation", "urgency"],
+    "explanation": "Uses fear of a foreign login attempt to prompt a rushed click, links to an unrelated domain, and threatens data loss for inaction."
+  },
+  {
+    "id": 10,
+    "subject": "Quick question about the report",
+    "sender_name": "Dana Osei",
+    "sender_email": "dana.osei@yourcompany.com",
+    "body": "Hi,\n\nDo you have the latest version of the Q3 report? I want to double check the numbers before the meeting.\n\nThanks,\nDana",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Short, plausible internal request with no links, no urgency, and a normal company email address."
+  },
+  {
+    "id": 11,
+    "subject": "Action Required: Update your payment information",
+    "sender_name": "Netflix Billing",
+    "sender_email": "billing@netflix-account-update.info",
+    "body": "Dear Customer,\n\nWe were unable to process your last payment. Please update your payment information within 24 hours to avoid service interruption.\n\nUpdate now: http://netflix-account-update.info/billing\n\nNetflix Billing Team",
+    "is_phishing": true,
+    "red_flags": ["mismatched_domain", "urgency", "credential_request", "generic_greeting"],
+    "explanation": "Netflix does not use a '.info' domain, the greeting is generic rather than using your actual name, and it pressures you to enter payment details through an unfamiliar link."
+  },
+  {
+    "id": 12,
+    "subject": "Welcome to the design review channel",
+    "sender_name": "Notion",
+    "sender_email": "notifications@notion.so",
+    "body": "Hi,\n\nYou've been added to the 'Design Review' workspace by a teammate. Click below to view the workspace.\n\nhttps://notion.so/workspace/design-review\n\nIf you weren't expecting this, you can safely ignore this email.",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Sent from the real notion.so domain, low-stakes content, and it explicitly tells you it's safe to ignore if unexpected rather than pressuring action."
+  },
+  {
+    "id": 13,
+    "subject": "Final Notice: Package held at customs",
+    "sender_name": "DHL Express",
+    "sender_email": "support@dhl-parcel-tracking.co",
+    "body": "Your package is being held at customs due to unpaid import fees of $3.99.\n\nPay now to release your package: http://dhl-parcel-tracking.co/pay\n\nFailure to pay within 12 hours will result in your package being returned to sender.",
+    "is_phishing": true,
+    "red_flags": ["urgency", "mismatched_domain", "suspicious_link", "threat_intimidation"],
+    "explanation": "A tiny fee combined with a tight deadline is a classic pressure tactic, and the domain does not match DHL's real domain."
+  },
+  {
+    "id": 14,
+    "subject": "Your flight itinerary - Confirmation #KL2291",
+    "sender_name": "Skyline Airlines",
+    "sender_email": "no-reply@skylineairlines.com",
+    "body": "Hi Jordan,\n\nThanks for booking with us. Here is your itinerary summary for confirmation #KL2291:\n\nDeparture: 09:40, Gate B12\nReturn: 18:15, Gate A4\n\nManage your booking at skylineairlines.com/manage.\n\nSafe travels,\nSkyline Airlines",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Matches a real booking confirmation number and name, no urgent threats, and directs you to the airline's own site rather than an embedded login link."
+  },
+  {
+    "id": 15,
+    "subject": "CEO Request - Need this handled discreetly",
+    "sender_name": "John Whitfield (CEO)",
+    "sender_email": "john.whitfield@yourcompany-exec.com",
+    "body": "Hi,\n\nI'm in a meeting and can't talk. I need you to purchase 5 gift cards for a client appreciation event and send me the codes. Keep this between us for now, I'll explain later.\n\nThanks,\nJohn",
+    "is_phishing": true,
+    "red_flags": ["threat_intimidation", "mismatched_domain", "credential_request", "urgency"],
+    "explanation": "This is a classic 'CEO fraud' pattern: authority pressure, secrecy request, urgency, an unusual request (gift card codes), and a domain that isn't the real company domain."
+  },
+  {
+    "id": 16,
+    "subject": "Your GitHub security digest",
+    "sender_name": "GitHub",
+    "sender_email": "notifications@github.com",
+    "body": "Hi,\n\nHere's your monthly security digest: 2 dependabot alerts resolved, 1 new alert in repo 'trainer-app'.\n\nView details at github.com/settings/security.\n\nGitHub",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Sent from the real github.com domain, routine informational content, no request for credentials or payment."
+  },
+  {
+    "id": 17,
+    "subject": "You must verify your mailbox or it will be deleted",
+    "sender_name": "Mail Administrator",
+    "sender_email": "admin@webmail-service-check.org",
+    "body": "your mailbox has exceded its storage limit and will be delete within 24 hour if not verifyed.\n\nclick hear to verify: http://webmail-service-check.org/verify-now\n\nMail Administrator",
+    "is_phishing": true,
+    "red_flags": ["spelling_grammar", "urgency", "mismatched_domain", "suspicious_link", "threat_intimidation"],
+    "explanation": "Multiple spelling and grammar errors ('exceded', 'verifyed', 'click hear'), invented urgency, and an unrelated external domain."
+  },
+  {
+    "id": 18,
+    "subject": "Reminder: Expense reports due Friday",
+    "sender_name": "Finance Team",
+    "sender_email": "finance@yourcompany.com",
+    "body": "Hi everyone,\n\nJust a reminder that expense reports for this month are due by Friday EOD. Submit them through the usual portal.\n\nThanks,\nFinance Team",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Routine internal deadline reminder from the real company domain, no links to click, no sensitive data requested."
+  },
+  {
+    "id": 19,
+    "subject": "LinkedIn: Someone viewed your profile 5 times",
+    "sender_name": "LinkedIn Alerts",
+    "sender_email": "alerts@linkedin-notify.com",
+    "body": "Someone has been checking out your profile! See who viewed you 5 times this week.\n\nClick here to see who: http://linkedin-notify.com/viewers\n\nLinkedIn Alerts",
+    "is_phishing": true,
+    "red_flags": ["mismatched_domain", "suspicious_link", "too_good_to_be_true"],
+    "explanation": "LinkedIn's real domain is linkedin.com, not 'linkedin-notify.com', and this curiosity-bait format is a common credential-harvesting pattern."
+  },
+  {
+    "id": 20,
+    "subject": "New comment on your pull request",
+    "sender_name": "GitLab",
+    "sender_email": "notifications@gitlab.com",
+    "body": "Hi,\n\nMarcus commented on your merge request 'Add dashboard charts':\n\n\"Looks good, just fix the chart labels before merging.\"\n\nView the comment at gitlab.com/yourcompany/trainer-app/-/merge_requests/12.\n\nGitLab",
+    "is_phishing": false,
+    "red_flags": [],
+    "explanation": "Sent from the real gitlab.com domain, references a plausible, specific work item, and has no urgency or unusual request."
+  }
+]
